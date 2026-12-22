@@ -1,0 +1,32 @@
+.nav-links {
+  flex-wrap: wrap;
+}
+
+.card {
+  overflow-wrap: anywhere;
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+.section + .section {
+  padding-top: 0;
+}
+
+.list li + li {
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 720px) {
+  .hero-grid {
+    gap: 20px;
+  }
+
+  .app-icon {
+    grid-row: 1;
+    width: 80px;
+    height: 80px;
+    border-radius: 18px;
+  }
+}

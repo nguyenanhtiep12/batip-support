@@ -13,6 +13,8 @@ https://support.batip.app
 ```text
 /              Support hub
 /hi-morse/     Hi Morse support
+/hi-battery/   Hi Battery support (English)
+/hi-battery/vi/ Hi Battery support (Vietnamese)
 ```
 
 ## GitHub Pages
